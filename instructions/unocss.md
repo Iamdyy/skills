@@ -1,0 +1,2 @@
+- 在 `SKILL.md` 中提醒智能体先检查 `uno.config.*`，了解可用的预设、规则和快捷方式。若不了解项目配置，避免擅自采用 Attributify 等进阶功能，先使用基本的 `class` 写法。
+- UnoCSS 可覆盖 Tailwind CSS 的常见用法，介绍语法时可以复用相应知识。

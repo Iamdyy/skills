@@ -1,0 +1,4 @@
+- 优先使用 TypeScript，而不是 JavaScript。
+- 从 Store 解构状态时使用 `storeToRefs`，以保留响应性。
+- 优先编写职责单一的小型 Store，避免庞大的单体 Store。
+- 将 API 请求放在独立的组合式函数中，不直接写进 Store 的 action。

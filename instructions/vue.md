@@ -1,0 +1,5 @@
+- 优先使用 TypeScript，而不是 JavaScript。
+- 优先使用 `<script setup lang="ts">`，而不是 `<script>`。
+- 不需要深层响应性时，出于性能考虑优先使用 `shallowRef` 而不是 `ref`。
+- 优先使用组合式 API，而不是选项式 API。
+- 不建议使用响应式 Props 解构。

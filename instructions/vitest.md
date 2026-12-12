@@ -1,0 +1,3 @@
+- 优先使用 TypeScript，而不是 JavaScript。
+- 使用 `vi.mock` 模拟模块。
+- 对失败后仍应继续执行测试的非关键断言，使用 `expect.soft`。

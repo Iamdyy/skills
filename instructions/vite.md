@@ -1,0 +1,3 @@
+- 优先使用 TypeScript，而不是 JavaScript。
+- 配置文件优先命名为 `vite.config.ts`。
+- 优先使用 ESM，避免使用 CJS。

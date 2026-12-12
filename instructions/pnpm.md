@@ -1,0 +1,1 @@
+- 优先将 pnpm 专用配置写入 `pnpm-workspace.yaml`。
